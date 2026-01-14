@@ -1,0 +1,13 @@
+# Output and cache
+output
+data
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+.venv
+
+# OS
+.DS_Store
+Thumbs.db
