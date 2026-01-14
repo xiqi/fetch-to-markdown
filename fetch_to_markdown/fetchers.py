@@ -28,6 +28,8 @@ def _extract_links_and_title(html: str, base_url: str) -> tuple[str | None, list
         title = soup.title.string.strip()
     links: list[str] = []
     for anchor in soup.find_all("a", href=True):
+        if not hasattr(anchor, "get"):
+            continue
         href = anchor.get("href")
         if not href:
             continue
